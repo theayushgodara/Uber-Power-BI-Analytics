@@ -264,10 +264,12 @@ This dashboard enables Uber stakeholders to:
 ## 👤 Author
 
 **Ayush**  
-Aspiring Data Analyst | Power BI | Data Analytics  
+Master’s student in Data Science and Artificial Intelligence with a foundation in machine learning, statistical analysis, and
+data visualization. Skilled in Python, SQL, and BI tools (Power BI, Tableau) for translating raw data into actionable business
+insights. Seeking a Data Analyst internship to apply analytical and problem-solving skills to real-world business challenges.
 
 📌 GitHub Repository:  
-
+https://github.com/theayushgodara/Uber-Power-BI-Analytics
 
 ---
 
